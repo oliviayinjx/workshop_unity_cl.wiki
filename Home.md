@@ -1,4 +1,4 @@
-Welcome to the workshop_unity_cl wiki!
+Coding lab workshop! Level greyboxing with Unity ProBuilder!
 
 ## Official Documentation
 
