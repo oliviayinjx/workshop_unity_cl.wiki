@@ -8,6 +8,10 @@ Welcome to the workshop_unity_cl wiki!
 ## Unity Tutorial
 [How to make a Video Game - Brackeys](https://youtu.be/j48LtUkZRjU)
 
+## Modeling Tutorial
+[Blender Beginner Tutorial](https://youtu.be/TPrnSACiTJ4)
+[Intro to Maya](https://youtu.be/LJLo6MafPVM)
+
 ## Video
 
 [GDC Level Design Workshop: Designing Celeste](https://youtu.be/4RlpMhBKNr0)
