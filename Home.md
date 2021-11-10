@@ -10,6 +10,7 @@ Welcome to the workshop_unity_cl wiki!
 
 ## Modeling Tutorial
 [Blender Beginner Tutorial](https://youtu.be/TPrnSACiTJ4)
+
 [Intro to Maya](https://youtu.be/LJLo6MafPVM)
 
 ## Video
