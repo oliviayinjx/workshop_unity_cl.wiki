@@ -6,4 +6,4 @@ Welcome to the workshop_unity_cl wiki!
 
 [Level Design 101 - Level Design Fundamentals - Extra Credits](https://youtu.be/pNvUWHquSHc)
 
-[How Level Design Can Tell a Story] (https://youtu.be/RwlnCn2EB9o)
+[How Level Design Can Tell a Story](https://youtu.be/RwlnCn2EB9o)
