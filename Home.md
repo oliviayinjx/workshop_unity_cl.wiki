@@ -25,3 +25,4 @@ Coding lab workshop! Level greyboxing with Unity ProBuilder!
 
 ## Slide
 [Level Design Workshop Slide](https://docs.google.com/presentation/d/1WUr659vmKk6yvMIlS_9q5tOwy0zn_VCc77q_clX-Y8E/edit?usp=sharing)
+[Intro to C# and Unity Wolrd](https://docs.google.com/presentation/d/1X67qrXyrJ_jXoLutHyriCJiD_a5j6GiSAKLiIXS0SD4/edit?usp=sharing)
