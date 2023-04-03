@@ -24,4 +24,4 @@ Coding lab workshop! Level greyboxing with Unity ProBuilder!
 [How Level Design Can Tell a Story](https://youtu.be/RwlnCn2EB9o)
 
 ## Slide
-[Workshop Slide](https://docs.google.com/presentation/d/1WUr659vmKk6yvMIlS_9q5tOwy0zn_VCc77q_clX-Y8E/edit?usp=sharing)
+[Level Design Workshop Slide](https://docs.google.com/presentation/d/1WUr659vmKk6yvMIlS_9q5tOwy0zn_VCc77q_clX-Y8E/edit?usp=sharing)
